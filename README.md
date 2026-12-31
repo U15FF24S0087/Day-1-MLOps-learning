@@ -50,5 +50,12 @@ Dictionary is:
  * changeable (Mutable)
  * No duplicate keys
  * Fast access using keys
- 
 
+7.  What is git ?
+ * git = Distributed Version control System(DVCS)
+ * Git is version control system used to keep track of changes made in your code
+ * created by Linux. 
+
+ 8. difference between git and githube
+
+ 
